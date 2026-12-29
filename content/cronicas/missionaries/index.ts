@@ -1,4 +1,5 @@
 import type { Chronicle } from "@/content/types";
+import { chronicle202612 } from "./2026-12";
 import { chronicle202611 } from "./2026-11";
 
 /**
@@ -8,7 +9,7 @@ import { chronicle202611 } from "./2026-11";
  * Nunca se publica con texto de relleno: si falta el texto real o las
  * fotos, queda con published: false.
  */
-export const missionariesChronicles: Chronicle[] = [chronicle202611];
+export const missionariesChronicles: Chronicle[] = [chronicle202612, chronicle202611];
 
 export function getPublishedChronicles(): Chronicle[] {
   return missionariesChronicles.filter((c) => c.published);
